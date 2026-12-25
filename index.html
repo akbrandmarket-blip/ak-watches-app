@@ -1,24 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ur" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AK Watches</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AK Brand Store</title>
 <style>
-body{margin:0;font-family:Arial;background:#111;color:#fff;text-align:center}
-h1{color:#d4af37;margin-top:40px}
-p{color:#ccc}
-.card{background:#222;margin:20px;padding:20px;border-radius:16px}
-button{background:#d4af37;border:0;padding:14px 28px;border-radius:30px;font-size:18px;font-weight:bold}
+body{margin:0;font-family:Arial;background:#000;color:#fff;text-align:center}
+header{padding:28px 15px 10px}
+.logo{width:82px;height:82px;margin:auto;border:3px solid #d4af37;border-radius:50%;color:#d4af37;font-size:34px;font-weight:bold;line-height:82px}
+h1{color:#d4af37;margin:12px 0 4px;letter-spacing:2px}
+.sub{color:#ccc;margin:0}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:18px 12px}
+.cat{flex:0 0 auto;border:1px solid #d4af37;color:#d4af37;border-radius:25px;padding:10px 16px;background:#111}
+.cat.off{border-color:#555;color:#999}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:5px 14px 20px}
+.card{background:#151515;border:1px solid #d4af37;border-radius:16px;padding:18px 10px}
+.watch{font-size:76px;line-height:1.2}
+.card h3{margin:8px 0;color:#fff}
+.btn{display:block;background:#d4af37;color:#000;text-decoration:none;font-weight:bold;padding:13px 8px;border-radius:10px;margin-top:12px}
+.seller{display:block;margin:0 14px 28px;border:2px solid #d4af37;color:#d4af37;text-decoration:none;font-weight:bold;padding:16px;border-radius:12px;font-size:18px}
 </style>
 </head>
 <body>
-<h1>AK WATCHES</h1>
-<p>Luxury watches for Pakistanis worldwide</p>
-<div class="card">
-<h2>Silver or Black?</h2>
-<p>Which one would you wear?</p>
-<button>Order on WhatsApp</button>
+<header>
+<div class="logo">AK</div>
+<h1>AK BRAND STORE</h1>
+<p class="sub">لگژری اسٹائل گھڑیاں</p>
+</header>
+
+<div class="cats">
+<div class="cat">⌚ گھڑیاں</div>
+<div class="cat off">عطر - جلد آ رہا ہے</div>
+<div class="cat off">جوتے - جلد آ رہا ہے</div>
+<div class="cat off">بیگ - جلد آ رہا ہے</div>
+<div class="cat off">چشمے - جلد آ رہا ہے</div>
 </div>
+
+<div class="grid" id="grid"></div>
+
+<a class="seller" href="https://wa.me/923149425411?text=Assalamualaikum,%20mujhe%20AK%20Brand%20Store%20mein%20dukandar%20banna%20hai">دکاندار بنیں</a>
+
+<script>
+let grid=document.getElementById('grid');
+for(let i=1;i<=6;i++){
+grid.innerHTML+=`<div class="card"><div class="watch">⌚</div><h3>لگژری اسٹائل گھڑی</h3><a class="btn" href="https://wa.me/923149425411?text=Assalamualaikum,%20is%20ghari%20ki%20qeemat%20bata%20dein.%20Mein%20screenshot%20bhej%20raha%20hoon">قیمت WhatsApp پر پوچھیں</a></div>`;
+}
+</script>
 </body>
 </html>
